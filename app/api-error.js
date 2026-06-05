@@ -1,8 +1,7 @@
 class ApiError extends Error {
     constructor(statusCode, message) {
-        super();
+        super(message); // Đảm bảo có message ở đây
         this.statusCode = statusCode;
-        this.message = message;
     }
 }
 
